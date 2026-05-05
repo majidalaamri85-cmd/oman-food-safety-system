@@ -1,0 +1,1 @@
+{% extends 'inspections/base.html' %}{% block content %}<h1>المنشآت</h1><a class="btn" href="/facilities/new/">إضافة منشأة</a><table><tr><th>الاسم</th><th>النشاط</th><th>المحافظة</th><th>الهاتف</th></tr>{% for f in facilities %}<tr><td>{{f.name}}</td><td>{{f.activity}}</td><td>{{f.governorate}}</td><td>{{f.phone}}</td></tr>{% endfor %}</table>{% endblock %}
