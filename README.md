@@ -17,10 +17,17 @@
 python -m venv .venv
 .venv\Scripts\activate  # Windows
 pip install -r requirements.txt
+copy .env.example .env
 python manage.py migrate
 python manage.py seed_v7
 python manage.py runserver
 ```
+
+## التجهيز للرفع إلى GitHub
+
+- تمت إضافة `.gitignore` لتجاهل ملفات البيئة المحلية وقاعدة البيانات المحلية والملفات المولدة والرفع المحلي.
+- انسخ `.env.example` إلى `.env` وعدل القيم محلياً قبل التشغيل.
+- راجع `git status` قبل الرفع للتأكد من عدم إدراج ملفات من `media/` أو `data/uploads/` أو `.env`.
 
 ## أوامر مهمة
 

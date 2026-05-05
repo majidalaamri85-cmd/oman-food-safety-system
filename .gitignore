@@ -1,0 +1,26 @@
+.env
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.sqlite3
+db.sqlite3
+
+# Django generated assets and local uploads
+media/
+staticfiles/
+data/uploads/
+
+# Tooling and editor files
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+.DS_Store
